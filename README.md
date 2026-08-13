@@ -36,7 +36,7 @@ To get the entire stack running locally, ensure you have **Docker** and **Docker
    docker compose up --build
    ```
 
-## 🌐 Access Points
+##  Access Points
 
 Once the stack is up, you can access the following services:
 
