@@ -1,4 +1,4 @@
-# GetFit (FitKerala) 🏋️‍♂️
+# GetFit (FitKerala) 
 
 A modern, high-performance Personal Fitness Assistant built for the FitKerala community. GetFit helps users log their weight, track workouts, and manage their nutrition with ease.
 
